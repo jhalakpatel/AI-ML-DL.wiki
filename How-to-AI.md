@@ -1,4 +1,4 @@
-![hmmm...](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiN27uNypzWAhWIxlQKHZR5DU8QjRwIBw&url=https%3A%2F%2Fmemegenerator.net%2Finstance%2F59976708%2Fwoody-buzz-everywhere-deep-learning-deep-learning-everywhere&psig=AFQjCNFjCzdMVOqLJZBcIKQdhmkIcMn0aw&ust=1505200230093729)
+![](https://cdn.meme.am/cache/instances/folder708/500x/59976708/woody-buzz-everywhere-deep-learning-deep-learning-everywhere.jpg)
 
 **What this is about:**
 This repo consists various of resources ranging from video lectures, books, blogs, notes to get started with Artificial Intelligence, Machine Learning, and Deep Learning. Feel free to fork the repo and contribute.
