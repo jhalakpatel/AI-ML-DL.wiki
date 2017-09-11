@@ -1,4 +1,4 @@
-****What this is about****
+**What this is about:**
 This repo consists various of resources ranging from video lectures, books, blogs, notes to get started with Artificial Intelligence, Machine Learning and Deep Learning to myself. Feel free to fork the repo and contribute.
 
 **Hands On Courses:**
