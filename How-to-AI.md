@@ -1,12 +1,10 @@
-# How to AI
-
 ![](https://cdn.meme.am/cache/instances/folder708/500x/59976708/woody-buzz-everywhere-deep-learning-deep-learning-everywhere.jpg)
 
 **What this is about:**
-This repo consists various of resources ranging from video lectures, books, blogs, notes to get started with Artificial Intelligence, Machine Learning, and Deep Learning. Feel free to fork the repo and contribute.
+This repo consists of various resources ranging from video lectures, books, blogs, notes to get started with Artificial Intelligence, Machine Learning, and Deep Learning. Feel free to fork the repo and contribute.
 
 **Hands On Courses:**
-1. [Machine Learning (Andrew Ng)](https://www.coursera.org/learn/machine-learning)`
+1. [Machine Learning (Andrew Ng)](https://www.coursera.org/learn/machine-learning)
 2. [Python for Machine Learning](https://pythonprogramming.net/machine-learning-tutorial-python-introduction/)
 3. [Deep Learning (Udacity)](https://www.udacity.com/course/deep-learning--ud730)
 4. [NLP using Natural Language ToolKit](https://pythonprogramming.net/tokenizing-words-sentences-nltk-tutorial/)
