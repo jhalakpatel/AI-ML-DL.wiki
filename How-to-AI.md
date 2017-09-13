@@ -7,7 +7,8 @@ This repo consists of various resources ranging from video lectures, books, blog
 1. [Machine Learning (Andrew Ng)](https://www.coursera.org/learn/machine-learning)
 2. [Python for Machine Learning](https://pythonprogramming.net/machine-learning-tutorial-python-introduction/)
 3. [Deep Learning (Udacity)](https://www.udacity.com/course/deep-learning--ud730)
-4. [NLP using Natural Language ToolKit](https://pythonprogramming.net/tokenizing-words-sentences-nltk-tutorial/)
+4. [Advance Deep Learning For Coders](http://course.fast.ai/start.html)
+5. [NLP using Natural Language ToolKit](https://pythonprogramming.net/tokenizing-words-sentences-nltk-tutorial/)
 
 ## Fundamentals Lectures:
 1. [Artificial Intelligence (MIT)](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/)
