@@ -28,6 +28,7 @@ This repo consists of various resources ranging from video lectures, books, blog
 ## Math Resources:
 1. [ML Math Essential : Part 1](http://courses.washington.edu/css490/2012.Winter/lecture_slides/02_math_essentials.pdf)
 2. [ML Math Essential : Part 2](http://courses.washington.edu/css490/2012.Winter/lecture_slides/06a_math_essentials_2.pdf)
+3. [Numerical Linear Algebra in Machine Learning](https://github.com/fastai/numerical-linear-algebra)
 
 ## Books:
 1. [Deep Learning by Goodfellow](http://www.deeplearningbook.org/)
