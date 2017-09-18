@@ -10,9 +10,24 @@ Insights:
 7. No Filter in CNN can be identical, as it is not optimal to learn the same filter. SGD wont allow it.
 8. Dealing with Large Images - foveation can be used (inspired from human eye) to do divide the image into low resolution and high resolution regions. Also we can build something like attention model (using RNN?? active research) - to refocus the attention of the network to do infer or train or learn weights.
 9. Retraining: Depending upon how the new features we want to learn differ from the current model - we need to retrain. for simple catsdogs model from imagenet - we can simply retrain the last dense layer. for statefarm - we can retrain all the dense layer. convolution layer retraining is not required as convolution layer basically learns spatial location - so no retraining is required. While retraining, we do not start with random weights - we start with imagenet optimal weights.
-
-
-
+10. Computational Complexity Vs Memory Utilization: In convolution layer, for 14x14 image, with 3x3x (512 filters) - lot of computation to calculate. But memory requirement is not large. For, Dense Layer, 4096 x 4096 - total number of weights - thus lot of memory utilization and less computation.
+11. Underfitting 
+12. Overfitting : Overfitting is bad, if the accuracy goes down.
+     1. Add More data
+     2. data augmentation : simply retraining the DNN with rotated, zoomed, moved images - such that it learns this kind of features - while validating the images. Channel Augmnetation - for color changes - as images might have different colors.
+     3. use architecture that generalize well
+     4. use regularization - L2 regularation. lossfunction += small_number x (squared sum of weights) : it will punish for having larger weights. 
+     5. use dropout
+     6. reduce architecture complexity              
+13. Dropout: Normally added to Dense or Fully connected layer. but dropout can also be performed on the convolutional layer. we dont want to dropout in earlier layer - as we are loosing for the all the next layers.
+14. Batch Normalization : Intution from Machine Learning input normalization. If any of the weight is very large - one of the layer will have big number - whole model become skewed. some exponents will become very large.
+Normalize at activations as well - does (mean substract and variance diviation wont work) - SGD wont allow - if SGD decides to do so. 
+Batch Norm Trick: Why? 10 times faster (as learning rate is 10 times faster)  ++ Reduces overfitting
+     1. Normalize the intermediate layers similar to input layers
+     2. Add two more paramters. 
+               1. 1 parameters is multiplied to all the activations (to set arbitrary standard deviation)
+               2. 1 parameters to add to all the activations to set the arbitrary mean
+     3. with both the normalization, model now knows that it can rescale all the weights while doing SGD
 
 ## Visualizing == Deeper and Better Understanding
 1. [Convolution Operation on a Image](http://setosa.io/ev/image-kernels/)
