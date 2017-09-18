@@ -1,7 +1,7 @@
 # Convolution Neural Networks Basics:
 
 Insights:
-1. [Using a combination of Weight Matrix and Activation (Non-Linear) function we can learn any arbitrary function] (http://neuralnetworksanddeeplearning.com/chap4.html)
+1. [Using a combination of Weight Matrix and Activation \(Non-Linear\) function we can learn any arbitrary function] (http://neuralnetworksanddeeplearning.com/chap4.html)
 2. Convolution is a subset of Weight Matrix Multiplication operation with the input layer - thus it can also learn any arbitrary function. Also convolutions are great with Image Feature learning. Thus can learn any arbitrary image features. Great!!!
 3. While doing MaxPooling, we are reducing number of information (generally half) - thus number of filter increases after Maxpooling layer.
 
