@@ -1,14 +1,16 @@
 # Natural Language Processing Basics
 
 ## Word2Vec
-1. [Skip Gram Word2Vec Tutorial](http://mccormickml.com/assets/word2vec/Alex_Minnaar_Word2Vec_Tutorial_Part_I_The_Skip-Gram_Model.pdf)
+1. [Overview and Insights to Word2Vec](https://blog.acolyer.org/2016/04/21/the-amazing-power-of-word-vectors/)
+
+2. [Skip Gram Word2Vec Tutorial](http://mccormickml.com/assets/word2vec/Alex_Minnaar_Word2Vec_Tutorial_Part_I_The_Skip-Gram_Model.pdf)
 ![Skip Gram Network Arch](http://mccormickml.com/assets/word2vec/skip_gram_net_arch.png)
 
-2. [Contiguous Bag of Words Tutorial](http://mccormickml.com/assets/word2vec/Alex_Minnaar_Word2Vec_Tutorial_Part_II_The_Continuous_Bag-of-Words_Model.pdf)
+3. [Contiguous Bag of Words Tutorial](http://mccormickml.com/assets/word2vec/Alex_Minnaar_Word2Vec_Tutorial_Part_II_The_Continuous_Bag-of-Words_Model.pdf)
 
-3. [Kaggle NLP Word2Vec](https://www.kaggle.com/c/word2vec-nlp-tutorial)
+4. [Kaggle NLP Word2Vec](https://www.kaggle.com/c/word2vec-nlp-tutorial)
 
-4. [Word2Vec with Negative Sampling](http://mccormickml.com/2017/01/11/word2vec-tutorial-part-2-negative-sampling/)
+5. [Word2Vec with Negative Sampling](http://mccormickml.com/2017/01/11/word2vec-tutorial-part-2-negative-sampling/)
 
 ## CBOW and Skip Gram 
 Both CBOW and Skip Gram are used to learn an underlying representation of any word i.e. text to number (vector) conversion. AS learning word representation is unsupervised, we need some way to "create" labels to train the model. Skip-gram and CBOW are two ways of creating those "[FAKE TASK](https://arxiv.org/pdf/1411.2738v3.pdf)" for the neural network. They are like output layers of the neural network, where we create labels for the input words and in turn, we learn the word embeddings.
