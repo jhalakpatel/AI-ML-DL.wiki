@@ -17,3 +17,6 @@ Both CBOW and Skip Gram are used to learn an underlying representation of any wo
 
 Any bag-of-words model assumes that we can learn what a word means by looking at the words that tend to appear near it. The CBOW model trains each word against its context. It asks "given this set of context words, what missing word is likely to also appear at the same time?"
 Skip-gram trains each the context against the word. It asks "given this single word, what are the other words that are likely to appear near it at the same time?"
+
+## Math
+1. [Euclidean Distance vs Cosine Distance](https://www.quora.com/Why-is-cosine-similarity-better-in-measuring-similarity-between-vectors-than-Euclidean-in-Vector-Space-model)
