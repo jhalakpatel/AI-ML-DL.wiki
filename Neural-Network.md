@@ -1,6 +1,6 @@
 ## Neural Network Basics:
 
-1. Back Propogation:
+1. Back Propagation: Reverse differentiation. Useful for calculating the gradient descent i.e. rate of change of output i.e. Loss function w.r.t. to inputs parameters e.g. weights. Makes neural network training very fast.
    1. [BackPropogation - Karpathy](http://cs231n.github.io/optimization-2/)
    2. [BackProp - DeepLearningAndNeuralNetwork Blog](http://neuralnetworksanddeeplearning.com/chap2.html)
    3. [BackProp - Colah's Blog](http://colah.github.io/posts/2015-08-Backprop/)
