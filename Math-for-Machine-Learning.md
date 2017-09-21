@@ -7,3 +7,4 @@
 6. [BackPropogation - Karpathy](http://cs231n.github.io/optimization-2/)
 7. [BackProp - DeepLearningAndNeuralNetwork Blog](http://neuralnetworksanddeeplearning.com/chap2.html)
 8. [BackProp - Colah's Blog](http://colah.github.io/posts/2015-08-Backprop/)
+9. [BackProp - Quora](https://www.quora.com/How-do-I-understand-the-beauty-of-the-backpropagation-algorithm)
