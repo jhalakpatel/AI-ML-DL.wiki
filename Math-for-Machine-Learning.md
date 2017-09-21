@@ -4,3 +4,6 @@
 3. Single Value Decomposition (SVD)
 4. Eigen Values and Eigen Faces
 5. Euclidean Distance
+6. [BackPropogation - Karpathy](http://cs231n.github.io/optimization-2/)
+7. [BackProp - DeepLearningAndNeuralNetwork Blog](http://neuralnetworksanddeeplearning.com/chap2.html)
+8. [BackProp - Colah's Blog](http://colah.github.io/posts/2015-08-Backprop/)
