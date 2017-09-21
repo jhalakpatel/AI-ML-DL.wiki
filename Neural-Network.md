@@ -11,8 +11,8 @@ From Wikipedia, Backpropagation, an abbreviation for “backward propagation of 
 
 2. Gradient Descent:
 
-
 3. Loss Function:
 
 4. Batch Normalization:
-   1. [
+   1. [Batch Norm with BackPropagation](https://kratzert.github.io/2016/02/12/understanding-the-gradient-flow-through-the-batch-normalization-layer.html)
+   2. 
