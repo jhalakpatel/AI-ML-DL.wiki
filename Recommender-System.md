@@ -9,8 +9,9 @@ There are two types:
    - Index all the unique words
    - create embeddings (with random data) or we can use Glove vectors for embeddings
    - for the given text - simply convert by a lookup into Embedding matrix
-  
+3. How many latent factors - depends on architecture decision - look at Word2Vec paper, experiment with sizes.
+4. Error range - for good model - model specific 
 
 DataSet : 
-1. [Movie Lense Benchmark](https://grouplens.org/datasets/movielens/)
+1. [Movie Lens Benchmark](https://grouplens.org/datasets/movielens/)
 
