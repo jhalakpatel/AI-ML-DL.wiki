@@ -1,4 +1,11 @@
 # Recurrent Neural Network Basics
+1. Why we need RNNs:
+   - Variable length Sequence
+   - Long-term dependency
+   - Stateful representation
+   - Memory
+
+
 
 1. [Getting Started with RNN: great tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
 
