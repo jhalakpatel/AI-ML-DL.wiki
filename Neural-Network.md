@@ -16,3 +16,5 @@ From Wikipedia, Backpropagation, an abbreviation for “backward propagation of 
 4. Batch Normalization:
    1. [Batch Norm with BackPropagation](https://kratzert.github.io/2016/02/12/understanding-the-gradient-flow-through-the-batch-normalization-layer.html)
    2. 
+
+5. [Data Leakage](https://machinelearningmastery.com/data-leakage-machine-learning/) : When information outside the dataset is used to create the model. When data we are using to train has information about what we are trying to predict.
