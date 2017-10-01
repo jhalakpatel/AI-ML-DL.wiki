@@ -37,3 +37,6 @@ This repo consists of various resources ranging from video lectures, books, blog
 ## AI Rockstars:
 1. [Andrej Karpathy](http://cs.stanford.edu/people/karpathy/)
 2. [ Geoffrey Hinton](http://www.cs.toronto.edu/~hinton/)
+
+## Courses:
+1. [Deep Learning Online Courses](https://medium.freecodecamp.org/dive-into-deep-learning-with-these-23-online-courses-bf247d289cc0)
