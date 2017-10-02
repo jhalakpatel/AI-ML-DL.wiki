@@ -11,7 +11,10 @@
 8. [Meta Programming](http://python-3-patterns-idioms-test.readthedocs.io/en/latest/Metaprogramming.html)
 
 # Numpy
+1. [Numpy:Manipulation and Creation](http://www.scipy-lectures.org/intro/numpy/index.html)
+2. 
 
 # Scipy
+1. [Scipy](http://www.scipy-lectures.org/intro/scipy.html)
 
 # 
