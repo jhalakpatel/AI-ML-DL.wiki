@@ -1,4 +1,5 @@
 # Python Basics
+1. [Basics](http://www.scipy-lectures.org/intro/language/python_language.html)
 
 # Python Expert
 1. [List Comprehensions](https://docs.python.org/3/tutorial/datastructures.html#tut-listcomps)
@@ -12,7 +13,6 @@
 
 # Numpy
 1. [Numpy:Manipulation and Creation](http://www.scipy-lectures.org/intro/numpy/index.html)
-2. 
 
 # Scipy
 1. [Scipy](http://www.scipy-lectures.org/intro/scipy.html)
