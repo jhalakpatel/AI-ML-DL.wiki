@@ -28,3 +28,7 @@ Batch Norm Trick: Why? 10 times faster (as learning rate is 10 times faster)  ++
                1. 1 parameters is multiplied to all the activations (to set arbitrary standard deviation)
                2. 1 parameters to add to all the activations to set the arbitrary mean
      3. with both the normalization, model now knows that it can rescale all the weights while doing SGD
+
+
+Convolution Inuition and basics:
+1. [Convolution Arithmetic Guide](http://deeplearning.net/software/theano/tutorial/conv_arithmetic.html)
