@@ -1,3 +1,7 @@
+### Cool Websites/Blogs 
 1. http://likemo.net/
 2. https://affinelayer.com/
-3. 
+
+### Paper Reading
+1. http://www.arxiv-sanity.com/
+2. Mendeley
