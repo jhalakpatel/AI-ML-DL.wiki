@@ -28,8 +28,3 @@ Batch Norm Trick: Why? 10 times faster (as learning rate is 10 times faster)  ++
                1. 1 parameters is multiplied to all the activations (to set arbitrary standard deviation)
                2. 1 parameters to add to all the activations to set the arbitrary mean
      3. with both the normalization, model now knows that it can rescale all the weights while doing SGD
-
-## Visualizing == Deeper and Better Understanding
-1. [Convolution Operation on a Image](http://setosa.io/ev/image-kernels/)
-2. [Visualizing CNN Paper](https://arxiv.org/pdf/1311.2901v3.pdf)
-3. [DeepViz](https://github.com/bruckner/deepViz)
