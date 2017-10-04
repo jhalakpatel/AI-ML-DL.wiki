@@ -5,9 +5,9 @@
    - Stateful representation
    - Memory
 
-![RNN Intuition](file:///Users/jhalakpatel/Desktop/Screen%20Shot%202017-09-26%20at%2011.45.46%20AM.png)
-[[images/ResNet_Intution.png]]
-
+![RNN Intuition]
+[[images/ResNet_unroll.png]]
+[[images/ResNet_roll.png]]
 
 1. [Getting Started with RNN: great tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
 
