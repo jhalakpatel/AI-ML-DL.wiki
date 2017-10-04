@@ -9,6 +9,8 @@ From Wikipedia, Backpropagation, an abbreviation for “backward propagation of 
    3. [BackProp - Colah's Blog](http://colah.github.io/posts/2015-08-Backprop/)
    4. [BackProp - Quora](https://www.quora.com/How-do-I-understand-the-beauty-of-the-backpropagation-algorithm)
 
+[[images/BackProp_Intuition.png]]
+
 2. Gradient Descent:
 
 3. Loss Function:
