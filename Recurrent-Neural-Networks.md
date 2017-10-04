@@ -5,13 +5,13 @@
    - Stateful representation
    - Memory
 
-![RNN Unrolled Version]
+### RNN Unrolled Version
 [[images/ResNet_unroll.png]]
 
-![RNN rolled Version]
+### RNN rolled Version
 [[images/ResNet_roll.png]]
 
-![LSTM and GRU Cell]
+### LSTM and GRU Cell
 [[images/GRU_LSTM.png]]
 
 1. [Getting Started with RNN: great tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
