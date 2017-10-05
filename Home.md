@@ -9,3 +9,8 @@ Tribal Knowledge:
 1. Reading Papers:
   1. Mendeley Desktop - for organizing and reading papers
   2. [arxiv-sanity-preserver](http://www.arxiv-sanity.com/)
+
+
+2. Productivity Links:
+  1. [Github Cheat-Sheet](https://github.com/tiimgreen/github-cheat-sheet) 
+  2. 
