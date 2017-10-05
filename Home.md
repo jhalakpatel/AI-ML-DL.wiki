@@ -4,6 +4,9 @@ Welcome to the AI-ML-DL wiki!
 2. [Neural Network - One Framework to Rule them all. Universal Approximation Theorem](http://neuralnetworksanddeeplearning.com/chap4.html)
 3. [Great Concept Visualization Website](http://setosa.io/#/)
 
+Blogs:
+1. [This Week in ML and AI](https://twimlai.com/)
+2. [Machine Think](http://machinethink.net/blog/)
 
 Tribal Knowledge:
 1. Reading Papers:
