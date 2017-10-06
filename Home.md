@@ -7,6 +7,7 @@ Welcome to the AI-ML-DL wiki!
 Blogs:
 1. [This Week in ML and AI](https://twimlai.com/)
 2. [Machine Think](http://machinethink.net/blog/)
+3. [Google Brain: Colahs and Team](https://distill.pub/)
 
 Tribal Knowledge:
 1. Reading Papers:
