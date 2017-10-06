@@ -5,3 +5,7 @@ They can be used with images for:
    2. Create Art
    3. Find and segment/localize objects
 
+
+### AutoEncoders
+[Basics](https://en.wikipedia.org/wiki/Autoencoder)
+
