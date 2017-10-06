@@ -11,5 +11,7 @@ The gist of GAN's:
 
 Thus, the NN will be able to create new images, (similar to real images) with adversarial discriminator.
 
+Problems while training GANs: Mode Collapse i.e. when generator and discriminator have reached a stalemate.
+
 1. [Pixel Art Using GANs](https://medium.com/@ageitgey/abusing-generative-adversarial-networks-to-make-8-bit-pixel-art-e45d9b96cee7)
 
