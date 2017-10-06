@@ -4,3 +4,4 @@
 3. Single Value Decomposition (SVD)
 4. Eigen Values and Eigen Faces
 5. Euclidean Distance
+6. [Affine Transformation](https://en.wikipedia.org/wiki/Affine_transformation)
