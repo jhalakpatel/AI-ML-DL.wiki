@@ -5,6 +5,9 @@
 1. [ImageNet]()
 2. [MNIST](http://yann.lecun.com/exdb/mnist/)
 
+## Scene Understanding
+1. [Large Scale Scene Understanding - LSUN](http://lsun.cs.princeton.edu/2016/)
+
 ## Machine Learning
 1. [UCI Machine Learning Datasets](https://archive.ics.uci.edu/ml/datasets.html)
 
