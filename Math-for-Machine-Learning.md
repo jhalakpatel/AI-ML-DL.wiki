@@ -5,3 +5,7 @@
 4. Eigen Values and Eigen Faces
 5. Euclidean Distance
 6. [Affine Transformation](https://en.wikipedia.org/wiki/Affine_transformation)
+
+
+## Blogs
+1. [Matrix Factorization](https://sites.google.com/site/igorcarron2/matrixfactorizations)
