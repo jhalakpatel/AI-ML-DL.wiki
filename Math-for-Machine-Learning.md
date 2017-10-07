@@ -9,3 +9,6 @@
 
 ## Blogs
 1. [Matrix Factorization](https://sites.google.com/site/igorcarron2/matrixfactorizations)
+
+## Videos
+1. [Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
