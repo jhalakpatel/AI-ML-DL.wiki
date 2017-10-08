@@ -2,7 +2,17 @@
 1. [Basic Tensor Operations](https://hackernoon.com/learning-ai-if-you-suck-at-math-p4-tensors-illustrated-with-cats-27f0002c9b32)
 2. Principal Component Analysis
 3. Single Value Decomposition (SVD)
-4. Eigen Values and Eigen Faces
+4. Eigen Values and Eigen-Vectors: Eigen-Vectors can be used as a bases for representing any vector (for eg) in N dimension space. 
+For a general setting, we have a system, which takes N dim input "x", applies some Linear Transformation i.e. "A", we are interested in knowing output y = Ax. Now matrix multiplication is computationally intensive. How to deal with it.
+Eigen-Vectors to the rescue. Eigen-Vectors are the vectors which do not change direction when a Linear Transformation "A" is applied to it. Thus, A. (Eigen-Vector) = Lambda (some constant) x Eigen-Vector.
+Thus Eigen-Vector i.e. V is only scaled.
+Now for any system, we V is the bases, any input x can be represented as linear combination of V. 
+x = bV. So, y = Ax --> A (bV) --> b (AV) --> b . Lambda . V. Thus easier to calculate the transformation.
+Useful Links For Intution: [1](https://math.stackexchange.com/questions/1814197/i-need-an-intuitive-explanation-of-eigenvalues-and-eigenvectors) [2](https://math.stackexchange.com/questions/243533/how-to-intuitively-understand-eigenvalue-and-eigenvector)
+
+
+
+
 5. Euclidean Distance
 6. [Affine Transformation](https://en.wikipedia.org/wiki/Affine_transformation)
 
