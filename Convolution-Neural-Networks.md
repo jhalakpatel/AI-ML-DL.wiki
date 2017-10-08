@@ -32,3 +32,4 @@ Batch Norm Trick: Why? 10 times faster (as learning rate is 10 times faster)  ++
 
 Convolution Inuition and basics:
 1. [Convolution Arithmetic Guide](http://deeplearning.net/software/theano/tutorial/conv_arithmetic.html)
+2. [Convolution from Different Perspective](https://medium.com/impactai/cnns-from-different-viewpoints-fab7f52d159c)
