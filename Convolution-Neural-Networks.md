@@ -30,6 +30,12 @@ Batch Norm Trick: Why? 10 times faster (as learning rate is 10 times faster)  ++
      3. with both the normalization, model now knows that it can rescale all the weights while doing SGD
 
 
+#### 1 x 1 Convolution [Great Post](http://iamaaditya.github.io/2016/03/one-by-one-convolution/)
+They are simply used for dimensionalality reduction. 1x1 convolution - feature pooling technique. It is sum pooling of 
+features across various channels/feature maps. eg. for 200x200x50 tensor, with kernel 1x1x20 : we can add the feature maps for all 50 channels for each feature map and get tensor of reduced dimension i.e. 200x200x20.
+Although, 1x1 conv is linear, it is followed by non linear activation layer like ReLU. Transformation is learned through SGD. Also it suffers from less overfitting due to smaller kernel i.e. 1x1
+In modern architecture, it can be used to make network more wider rather than deeper. In GoogleNet paper, they had 1x1 conv operations before 3x3 or 5x5 conv operations to reduce dimensions. Its not simple stacking of two step conv, but a conv followed by non linear layer. 1x1 conv can not be initial conv, as initial conv needs larger kernel with large receptive field to capture local spatial information. In Summary, 1x1 conv is like cross-channel parametric pooling.
+
 Convolution Inuition and basics:
 1. [Convolution Arithmetic Guide](http://deeplearning.net/software/theano/tutorial/conv_arithmetic.html)
 2. [Convolution from Different Perspective](https://medium.com/impactai/cnns-from-different-viewpoints-fab7f52d159c)
