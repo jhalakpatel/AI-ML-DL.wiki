@@ -10,9 +10,6 @@ Now for any system, we V is the bases, any input x can be represented as linear 
 x = bV. So, y = Ax --> A (bV) --> b (AV) --> b . Lambda . V. Thus easier to calculate the transformation.
 Useful Links For Intution: [1](https://math.stackexchange.com/questions/1814197/i-need-an-intuitive-explanation-of-eigenvalues-and-eigenvectors) [2](https://math.stackexchange.com/questions/243533/how-to-intuitively-understand-eigenvalue-and-eigenvector)
 
-
-
-
 5. Euclidean Distance
 6. [Affine Transformation](https://en.wikipedia.org/wiki/Affine_transformation)
 
@@ -22,3 +19,6 @@ Useful Links For Intution: [1](https://math.stackexchange.com/questions/1814197/
 
 ## Videos
 1. [Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+
+## CheatSheet
+1. [Linear Algebra CheatSheet](https://medium.com/towards-data-science/linear-algebra-cheat-sheet-for-deep-learning-cd67aba4526c)
