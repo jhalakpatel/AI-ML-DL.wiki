@@ -31,6 +31,10 @@ Increasing number of layers -- not the time steps at each time step is called st
 ### Variants of RNNs: 
 Based on the type of "CELL". Each "CELL" have unique gating mechanism i.e. how to control flow of the information from input to current state, from previous step to current state, and from current state to output. The shape of W, U and V will now have 3 layers of Weight Matrix (satisfying the input matrix dimensions for multiplication)
 
+### Attention Mechanism in RNNs:
+in Seq2Seq framework entire information is encoded into fixed length vector i.e. context. With length of sequence getting larger, we are loosing information. Attention mechanism allows decoder of the se2seq arch to look at the input sequence while decoding. Thus encoder does not have to encoder every useful information from the input. Thus at each time step of the decoder, a distinct context vector "Ci" is generated for word "Yi". "Ci" is weighted sum of hidden states of the encoder.
+Contribution of each encoder hidden state is determined by alignment model parameter (which is also trained with the model). As each output sequence word is aligned to different parts of the input sequence. Thus alignment model will tell the measure of how well the output at position "i" match with the inputs at around position "j". Based on the alignment model we take weighted sum of input contexts (hidden states) to generate each word of the output sequence.
+
 ### RNN rolled Version
 [[images/ResNet_roll.png]]
 
