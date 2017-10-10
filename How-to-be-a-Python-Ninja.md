@@ -17,4 +17,8 @@
 # Scipy
 1. [Scipy](http://www.scipy-lectures.org/intro/scipy.html)
 
-# 
+# Advance Python
+1. [Python Syntax](http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html)
+2. [Advance Topics](https://www.python-course.eu/advanced_topics.php)
+3. [Python for Data Science](https://www.edx.org/course/introduction-python-data-science-microsoft-dat208x-7)
+4. [Intro to Python Data Science](https://www.datacamp.com/courses/intro-to-python-for-data-science)
