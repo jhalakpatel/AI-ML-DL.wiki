@@ -22,5 +22,9 @@
 
 2. [Machine Translation](https://medium.com/@ageitgey/machine-learning-is-fun-part-5-language-translation-with-deep-learning-and-the-magic-of-sequences-2ace0acca0aa)
 
+3. [Unfolding RNNs : 1](http://suriyadeepan.github.io/2017-01-07-unfolding-rnn/)
+
+4. [Unfolding RNNs : 2](http://suriyadeepan.github.io/2017-02-13-unfolding-rnn-2/)
+
 
 
