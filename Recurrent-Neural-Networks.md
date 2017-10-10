@@ -14,17 +14,17 @@
 ### LSTM and GRU Cell
 [[images/GRU_LSTM.png]]
 
-1. [Getting Started with RNN: great tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
-
 ## RNN Blogs
 
 1. [Unreasonable Effectiveness of RNN - Karpathy](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
-2. [Machine Translation](https://medium.com/@ageitgey/machine-learning-is-fun-part-5-language-translation-with-deep-learning-and-the-magic-of-sequences-2ace0acca0aa)
+2. [Getting Started with RNN: Great Tutorial from WildML](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
 
-3. [Unfolding RNNs : 1](http://suriyadeepan.github.io/2017-01-07-unfolding-rnn/)
+3. [Machine Translation](https://medium.com/@ageitgey/machine-learning-is-fun-part-5-language-translation-with-deep-learning-and-the-magic-of-sequences-2ace0acca0aa)
 
-4. [Unfolding RNNs : 2](http://suriyadeepan.github.io/2017-02-13-unfolding-rnn-2/)
+4. [Unfolding RNNs : 1](http://suriyadeepan.github.io/2017-01-07-unfolding-rnn/)
+
+5. [Unfolding RNNs : 2](http://suriyadeepan.github.io/2017-02-13-unfolding-rnn-2/)
 
 
 
