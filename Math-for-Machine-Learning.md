@@ -1,6 +1,10 @@
 # Math Basics
 1. [Basic Tensor Operations](https://hackernoon.com/learning-ai-if-you-suck-at-math-p4-tensors-illustrated-with-cats-27f0002c9b32)
-2. Principal Component Analysis
+2. [Principal Component Analysis](https://georgemdallas.wordpress.com/2013/10/30/principal-component-analysis-4-dummies-eigenvectors-eigenvalues-and-dimension-reduction/): When dealing with high dimensions, but the information can be captured in lower dimensions i.e. data has low intrinsic dimensionality which makes the algorithm scalable and lifts the curse of high dimensions. PCA is useful for eliminating higher dimensions. 
+
+Intuitions: Principal components are the directions in which data has the highest variance. 
+
+
 3. Single Value Decomposition (SVD)
 4. Eigen Values and Eigen-Vectors: Eigen-Vectors can be used as a bases for representing any vector (for eg) in N dimension space. 
 For a general setting, we have a system, which takes N dim input "x", applies some Linear Transformation i.e. "A", we are interested in knowing output y = Ax. Now matrix multiplication is computationally intensive. How to deal with it.
