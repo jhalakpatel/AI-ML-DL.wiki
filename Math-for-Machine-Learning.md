@@ -2,7 +2,8 @@
 1. [Basic Tensor Operations](https://hackernoon.com/learning-ai-if-you-suck-at-math-p4-tensors-illustrated-with-cats-27f0002c9b32)
 2. [Principal Component Analysis](https://georgemdallas.wordpress.com/2013/10/30/principal-component-analysis-4-dummies-eigenvectors-eigenvalues-and-dimension-reduction/): When dealing with high dimensions, but the information can be captured in lower dimensions i.e. data has low intrinsic dimensionality which makes the algorithm scalable and lifts the curse of high dimensions. PCA is useful for eliminating higher dimensions. 
 
-Intuitions: Principal components are the directions in which data has the highest variance. 
+      [Intuitions](https://stats.stackexchange.com/questions/2691/making-sense-of-principal-component-analysis-eigenvectors-eigenvalues): Principal components are the directions in which data has the highest variance. The direction of the first principal component is given by the first eigenvector of the covariance matrix.
+PCA is not selecting some characteristics and discarding the others. Instead, it constructs some new characteristics that turn out to summarize our list 
 
 
 3. Single Value Decomposition (SVD)
@@ -17,6 +18,7 @@ Useful Links For Intution: [1](https://math.stackexchange.com/questions/1814197/
 5. Euclidean Distance
 6. [Affine Transformation](https://en.wikipedia.org/wiki/Affine_transformation)
 7. [Kronecker Product - Outer Product of Matrices](https://en.wikipedia.org/wiki/Kronecker_product)
+8. Covariance Matrix - 
 
 
 ## Blogs
