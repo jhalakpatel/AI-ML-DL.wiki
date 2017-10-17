@@ -52,3 +52,5 @@ Contribution of each encoder hidden state is determined by alignment model param
 4. [Unfolding RNNs : 1](http://suriyadeepan.github.io/2017-01-07-unfolding-rnn/)
 
 5. [Unfolding RNNs : 2](http://suriyadeepan.github.io/2017-02-13-unfolding-rnn-2/)
+
+6. [LSTM Implementation](https://machinelearningmastery.com/understanding-stateful-lstm-recurrent-neural-networks-python-keras/)
