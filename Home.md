@@ -8,6 +8,7 @@ Blogs:
 1. [This Week in ML and AI](https://twimlai.com/)
 2. [Machine Think](http://machinethink.net/blog/)
 3. [Google Brain: Colahs and Team](https://distill.pub/)
+4. [150 Machine Learning, NLP, Python Tuts](https://unsupervisedmethods.com/over-150-of-the-best-machine-learning-nlp-and-python-tutorials-ive-found-ffce2939bd78)
 
 Tribal Knowledge:
 1. Reading Papers:
