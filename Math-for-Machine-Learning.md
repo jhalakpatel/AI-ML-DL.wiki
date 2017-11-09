@@ -30,3 +30,6 @@ Useful Links For Intution: [1](https://math.stackexchange.com/questions/1814197/
 
 ## CheatSheet
 1. [Linear Algebra CheatSheet](https://medium.com/towards-data-science/linear-algebra-cheat-sheet-for-deep-learning-cd67aba4526c)
+
+## Aside
+1. [Time Complexity of Mathematical-Arithmetic Operations](https://en.wikipedia.org/wiki/Computational_complexity_of_mathematical_operations)
