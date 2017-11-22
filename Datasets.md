@@ -17,4 +17,7 @@
 ## Collaborating Filtering (Recommender System)
 1. [MovieLense Rating Dataset](https://grouplens.org/datasets/movielens/)
 
+## Autonomous Driving dataset
+1. [KITTI - Vision Dataset](http://www.cvlibs.net/datasets/kitti/)
+
 
