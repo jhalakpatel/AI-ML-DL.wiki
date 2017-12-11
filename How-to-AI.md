@@ -9,6 +9,7 @@ This repo consists of various resources ranging from video lectures, books, blog
 3. [Deep Learning (Udacity)](https://www.udacity.com/course/deep-learning--ud730)
 4. [Advance Deep Learning For Coders](http://course.fast.ai/start.html)
 5. [NLP using Natural Language ToolKit](https://pythonprogramming.net/tokenizing-words-sentences-nltk-tutorial/)
+6. [Reinforcement Learning](https://www.youtube.com/watch?v=2pWv7GOvuf0&index=1&list=PL7-jPKtc4r78-wCZcQn5IqyuWhBZ8fOxT)
 
 ## Fundamentals Lectures:
 1. [Artificial Intelligence (MIT)](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/)
